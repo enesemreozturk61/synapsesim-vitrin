@@ -2,7 +2,7 @@
 
 **Robotunu gerçeğinden önce çalıştırdığın robotik simülatörü.** Fizik, ışın izleme, ekran kartında eğitim ve ROS 2 tek uygulamada; hepsi 6 GB ekran kartlı bir dizüstünde çalışıyor.
 
-[![SynapseAlp yürüyor](onizleme/tanitim.webp)](videolar/tanitim.mp4)
+![SynapseAlp yürüyor](onizleme/tanitim.webp)
 
 Bu yürüyüşü kimse çizmedi: insansı robotumuz SynapseAlp onu 10 dakikalık eğitimde kendisi buldu.
 
@@ -10,13 +10,13 @@ Bu yürüyüşü kimse çizmedi: insansı robotumuz SynapseAlp onu 10 dakikalık
 
 **Projeler:** [Dronla teslimat](#dört-dron-sekiz-kutu-on-altı-ev) · [Su altı mağarası](#haritası-olmayan-mağarada-kayıp-kutu) · [Hastane](#her-odaya-doğru-ilaç) · [Yürüme ve takla](#önce-yürümek-sonra-geriye-takla) · [Depo](#banttan-rafa-el-değmeden) · [144 araçlık filo](#144-araç-144-ayrı-harita)
 
-Önizlemeye tıklayınca videosu, "tam film" bağlantısı varsa uzun hali açılır. Video tarayıcıda oynamazsa dosya sayfasındaki indirme düğmesini kullan.
+Videolar bu sayfada oynar. Uzun filmler büyük olduğu için bağlantısına tıklayınca iner.
 
 ---
 
 ## Dört dron, sekiz kutu, on altı ev
 
-[![Dronla teslimat](onizleme/proje_drone.webp)](videolar/proje_drone.mp4)
+https://github.com/user-attachments/assets/edaf9cb9-140f-436e-8be3-a99ca5d2926e
 
 Dört SynapseValkyrie, sekiz kutuyu depodan evlerin önündeki standlara taşır. Adresler ve kutu ağırlıkları her başlatmada yeniden çekilir, yani uçuşlar ezber değildir.
 
@@ -32,13 +32,13 @@ Dört SynapseValkyrie, sekiz kutuyu depodan evlerin önündeki standlara taşır
 
 *Hafif rüzgârda. Kutuların yeri kamerayla bulunmaz, simülasyondan alınır.*
 
-**[Tam film, 73 saniye](filmler/dron_teslimat.mp4)**
+**[Tam filmi indir, 73 saniye, 83 MB](../../raw/main/filmler/dron_teslimat.mp4)**
 
 ---
 
 ## Haritası olmayan mağarada kayıp kutu
 
-[![Su altı mağarası](onizleme/proje_magara.webp)](videolar/proje_magara.mp4)
+https://github.com/user-attachments/assets/c9493e1d-ed96-432d-870e-f6dc86136b9c
 
 SynapseAbyss, daha önce görmediği karanlık bir su altı mağarasına girer, kayıp kutuyu bulur ve yüzeye çıkarır. Mağara ve kutunun yeri her başlatmada baştan üretilir.
 
@@ -55,13 +55,13 @@ SynapseAbyss, daha önce görmediği karanlık bir su altı mağarasına girer, 
 
 *40 mağaranın 10'unda kayaya değdi.*
 
-**[Tam film, 90 saniye](filmler/magara.mp4)**
+**[Tam filmi indir, 90 saniye, 51 MB](../../raw/main/filmler/magara.mp4)**
 
 ---
 
 ## Her odaya doğru ilaç
 
-[![Hastanede ilaç dağıtımı](onizleme/proje_hastane.webp)](videolar/proje_hastane.mp4)
+https://github.com/user-attachments/assets/702fa384-cf6b-4e2d-84ee-c09927d704b4
 
 SynapseAlp ilaç arabasını iki eliyle iter, listedeki odalara girer ve her hastanın masasına doğru şişeyi koyar.
 
@@ -77,13 +77,13 @@ SynapseAlp ilaç arabasını iki eliyle iter, listedeki odalara girer ve her has
 
 *40 turun 8'inde bir eşyaya değdi. Şişenin yerini veren bir kameranın bulunduğu varsayılır.*
 
-**[Tam film, 89 saniye](filmler/hastane.mp4)**
+**[Tam filmi indir, 89 saniye, 55 MB](../../raw/main/filmler/hastane.mp4)**
 
 ---
 
 ## Önce yürümek, sonra geriye takla
 
-[![Yürüme ve takla eğitimi](onizleme/proje_takla.webp)](videolar/proje_takla.mp4)
+https://github.com/user-attachments/assets/7410933c-0165-414d-904f-8705443ca207
 
 Yürüyüşü kimse göstermez. SynapseAlp'in kopyaları ekran kartında aynı anda dener, düşer ve öğrenir. Sonra aynı robot 40 cm'lik bir kasadan geriye takla atmayı öğrenir.
 
@@ -98,13 +98,17 @@ Yürüyüşü kimse göstermez. SynapseAlp'in kopyaları ekran kartında aynı a
 
 *Düz yerden takla atamaz, kasa gerekir. Eğitim kamerayla değil, eklem açıları, dönme hızı ve yer çekiminin yönüyle yapılır. Robotun kendi hızını ve yerini küçük bir hatayla bildiği varsayılır.*
 
-**[Tam film, 71 saniye](filmler/yurume_ve_takla.mp4)** · [Alp basamak çıkıyor](videolar/alp_basamak.mp4)
+**[Tam filmi indir, 71 saniye, 69 MB](../../raw/main/filmler/yurume_ve_takla.mp4)**
+
+Aynı robot basamak çıkarken:
+
+https://github.com/user-attachments/assets/f9bb7920-1c0e-4625-a122-a7b5f99e2428
 
 ---
 
 ## Banttan rafa, el değmeden
 
-[![Otomatik depo](onizleme/proje_depo.webp)](videolar/proje_depo.mp4)
+https://github.com/user-attachments/assets/e9ad9052-a21a-4055-8ee9-5b0dc02ea5c2
 
 Taşıma bantları, SynapseBora kolları ve SynapseKervan araçları aynı fizik dünyasında birlikte çalışır.
 
@@ -124,7 +128,7 @@ Taşıma bantları, SynapseBora kolları ve SynapseKervan araçları aynı fizik
 
 ## 144 araç, 144 ayrı harita
 
-[![144 araçlık filo](onizleme/proje_filo.webp)](videolar/proje_filo.mp4)
+https://github.com/user-attachments/assets/14326c3d-2985-4920-9379-c7fd4c3a7377
 
 Her SynapseScout konumunu ve haritasını kendi 2B LiDAR'ından çıkarır (SLAM). Salonun planı hiçbirine verilmez. Videonun sağ üstünde bütün haritalar üst üste görünür.
 
@@ -142,13 +146,49 @@ Her SynapseScout konumunu ve haritasını kendi 2B LiDAR'ından çıkarır (SLAM
 
 ## Yedi özgün robot
 
-Hepsini kendimiz tasarladık. Resme tıkla, robotun videosu açılsın.
+Hepsini kendimiz tasarladık.
 
-| | | |
-|---|---|---|
-| [![Alp](gorseller/robot_alp.jpg)](videolar/robot_alp.mp4) **SynapseAlp**, insansı | [![Scout](gorseller/robot_scout.jpg)](videolar/robot_scout.mp4) **SynapseScout**, otonom kara aracı | [![Valkyrie](gorseller/robot_valkyrie.jpg)](videolar/robot_valkyrie.mp4) **SynapseValkyrie**, dört rotorlu dron |
-| [![Abyss](gorseller/robot_abyss.jpg)](videolar/robot_abyss.mp4) **SynapseAbyss**, su altı aracı | [![Baja](gorseller/robot_baja.jpg)](videolar/robot_baja.mp4) **SynapseBaja**, arazi aracı | [![Bora](gorseller/robot_bora.jpg)](videolar/robot_bora.mp4) **SynapseBora**, altı eksenli kol |
-| [![Kervan](gorseller/robot_kervan.jpg)](videolar/robot_kervan.mp4) **SynapseKervan**, depo aracı | | |
+### SynapseAlp, insansı robot
+
+Yürümeyi ekran kartında öğrendi, düşünce kendi kalkar.
+
+https://github.com/user-attachments/assets/615a54a2-5d70-4bd5-ac76-2a6e1313f2f7
+
+### SynapseScout, otonom kara aracı
+
+Haritasını LiDAR'ıyla çıkarır; 144 araçlık filonun üyesi.
+
+https://github.com/user-attachments/assets/c2e302b3-d2b5-42aa-a74f-c848ef19ef73
+
+### SynapseValkyrie, dört rotorlu dron
+
+Kutuları evlere taşıyan dron.
+
+https://github.com/user-attachments/assets/133866a0-390b-439d-aaea-b5ed29c31d09
+
+### SynapseAbyss, su altı aracı
+
+Sonarı ve kıskacıyla mağaradan kutu çıkarır.
+
+https://github.com/user-attachments/assets/a2416ef2-66ec-4511-b132-f859c7ed8f22
+
+### SynapseBaja, arazi aracı
+
+Bağımsız süspansiyonuyla bozuk zeminde gider.
+
+https://github.com/user-attachments/assets/1e7712f1-3eb4-4c07-92c2-02b9d3667271
+
+### SynapseBora, altı eksenli kol
+
+Banttaki kutuyu aracın çatalına koyar.
+
+https://github.com/user-attachments/assets/c591b19b-bc1e-41e7-99ba-082b0665e0a1
+
+### SynapseKervan, depo aracı
+
+Kutuları raflara yerleştirir.
+
+https://github.com/user-attachments/assets/b45d7a47-f776-4a3b-bd0d-dc1d9697f574
 
 ---
 
